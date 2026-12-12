@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>원리사주 개인정보처리방침 / Wonri Saju Privacy Policy</title><style>body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.7;color:#222}
+h1{font-size:1.7em}h2{font-size:1.25em;margin-top:2em;border-bottom:1px solid #eee;padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:.92em;margin:12px 0}th,td{border:1px solid #ddd;padding:8px;vertical-align:top;text-align:left}th{background:#f6f6f6}
+code{background:#f3f3f3;padding:1px 4px;border-radius:3px}a{color:#0b57d0}
+<body>
+<p class="lang"><a href="#ko">한국어</a><a href="#en">English</a></p>
+<h1 id="ko">원리사주 개인정보처리방침</h1>
+<p>시행일: 2026년 12월 12일</p>
+<p>원리사주(패키지 <code>com.minsapps.fortune</code>, 이하 "앱")는 민스컨설팅(이하 "개발자")이 제공하는 사주·풍수 앱입니다. 앱은 회원가입 없이 쓰며, 출생 정보와 사진은 기기 안에만 저장합니다. 지도 기능을 쓸 때만 아래 2항의 정보가 서버로 전송됩니다.</p>
+
+<h2>1. 기기 안에만 저장하는 정보</h2>
+<ul>
+<li>이용자가 입력한 사람의 이름(별명), 관계, 생년월일, 태어난 시간, 성별 기준, 생활 상황</li>
+<li>공간 이름, 사진, 평면도, 방향, 지도에서 고른 위치, 분석 결과</li>
+</ul>
+<p>이 정보는 개발자에게 보내지 않으며, 사주 계산도 기기에서 합니다. 앱을 삭제하거나 앱 데이터를 지우면 함께 지워집니다.</p>
+
+<h2>2. 지도 기능을 쓸 때 전송하는 정보</h2>
+<p>지도 화면을 열거나 주소를 찾거나 지형을 분석하면 아래 정보가 앱 서버(Vercel)를 거쳐 처리됩니다.</p>
+<table>
+<thead><tr><th>정보</th><th>쓰는 곳</th><th>전달받는 곳</th></tr></thead>
+<tbody>
+<tr><td>입력한 주소·장소 검색어</td><td>주소 찾기</td><td>VWorld(국토교통부)</td></tr>
+<tr><td>지도에서 고른 위치의 좌표와 보고 있는 지도 범위</td><td>지도 그림, 주변 건물·도로·하천, 땅 높이</td><td>VWorld, AWS 공개 지형 자료</td></tr>
+<tr><td>지도 그림 수신 개수, 화면 크기, 브라우저(WebView) 정보, 오류 내용</td><td>지도 오류 원인 확인</td><td>앱 서버 로그</td></tr>
+</tbody>
+</table>
+<ul>
+<li>이 정보에는 이름, 출생 정보, 사진이 들어가지 않으며 이용자 계정과 연결되지 않습니다.</li>
+<li>개발자는 검색어와 좌표를 따로 데이터베이스에 저장하지 않습니다. 다만 서버 운영 기록(접속 시각, IP 주소, 요청 주소)이 호스팅 사업자의 보관 기간 동안 남을 수 있습니다.</li>
+<li>전송 구간은 HTTPS로 암호화합니다.</li>
+</ul>
+
+<h2>3. 현재 위치</h2>
+<p><strong>현재 위치</strong> 버튼을 눌렀을 때만 위치 권한을 요청하고 한 번 읽습니다. 앱을 쓰지 않을 때는 위치를 읽지 않습니다. 읽은 위치는 지도에 표시되며, 그 주변 지도와 지형을 받기 위해 2항과 같이 전송됩니다. 권한을 거절해도 주소 검색이나 지도 누르기로 위치를 고를 수 있습니다.</p>
+
+<h2>4. 나침반</h2>
+<p>방향 센서 값은 기기 안에서만 쓰고 전송하지 않습니다.</p>
+
+<h2>5. 사용하는 권한</h2>
+<table>
+<thead><tr><th>권한</th><th>용도</th><th>필수 여부</th></tr></thead>
+<tbody>
+<tr><td>인터넷</td><td>지도와 지형 자료</td><td>자동(사용자에게 묻지 않는 권한)</td></tr>
+<tr><td>위치(정확한 위치·대략적인 위치)</td><td>현재 위치 버튼</td><td>선택</td></tr>
+</tbody>
+</table>
+<p>사진은 이용자가 고른 것만 읽으며 저장소 전체 접근 권한을 요청하지 않습니다.</p>
+
+<h2>6. 백업</h2>
+<ul>
+<li>앱의 백업 기능은 이용자가 고른 위치에 파일을 만듭니다. 이 파일은 암호화되지 않으며 출생 정보와 사진이 들어 있습니다.</li>
+<li>기기에서 Google 백업이 켜져 있으면 Android가 앱 데이터를 이용자의 Google 계정에 백업할 수 있습니다. 개발자는 이 백업에 접근할 수 없습니다.</li>
+</ul>
+
+<h2>7. 결과 보내기</h2>
+<p><strong>결과 보내기</strong>를 누르면 화면에 보이는 글을 이용자가 고른 앱(카카오톡, 메일 등)에 넘깁니다. 이름(별명)과 풀이가 들어가며 생년월일과 주소는 넣지 않습니다. 보내기 전에 내용을 고칠 수 있고, 개발자에게는 전송되지 않습니다.</p>
+
+<h2>8. 광고와 분석</h2>
+<p>앱에는 광고와 이용자 분석 도구가 없습니다.</p>
+
+<h2>9. 이용자의 권리</h2>
+<p>이용자는 언제든지 기기에서 입력한 정보와 기록을 열람·수정·삭제할 수 있습니다. 개발자가 보관하는 개인정보가 없으므로 개발자에게 별도로 요청할 정보는 없습니다. 궁금한 점은 아래 연락처로 문의해 주세요.</p>
+
+<h2>10. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 따로 수집하지 않습니다.</p>
+
+<h2>11. 개인정보 보호책임자 및 문의</h2>
+<ul>
+<li>개인정보 보호책임자: 민스컨설팅</li>
+<li>이메일: <a href="mailto:moviego1004@gmail.com">moviego1004@gmail.com</a></li>
+</ul>
+
+<h2>12. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 알립니다.</p>
+<ul>
+<li>2026년 12월 12일: 최초 시행</li>
+</ul>
+
+<hr>
+<h1 id="en">Wonri Saju Privacy Policy</h1>
+<p>Effective date: December 12, 2026</p>
+<p>Wonri Saju (package <code>com.minsapps.fortune</code>, the "App") is a Saju (Four Pillars) and feng shui app provided by Mins Consulting (the "Developer"). The App has no sign-up. Birth information and photos are stored only on your device. Only when you use map features is the information in Section 2 sent to a server.</p>
+
+<h2>1. Information stored only on your device</h2>
+<ul>
+<li>Names (nicknames), relationships, birth dates, birth times, gender basis and life situations you enter for people</li>
+<li>Space names, photos, floor plans, directions, locations picked on the map, and analysis results</li>
+</ul>
+<p>This information is never sent to the Developer, and Saju calculations run on the device. It is deleted when you uninstall the App or clear its data.</p>
+
+<h2>2. Information sent when you use map features</h2>
+<p>When you open the map, search for an address or analyze terrain, the following is processed through the App's server (Vercel).</p>
+<table>
+<thead><tr><th>Information</th><th>Purpose</th><th>Recipient</th></tr></thead>
+<tbody>
+<tr><td>Address or place search terms you enter</td><td>Address search</td><td>VWorld (Korean Ministry of Land, Infrastructure and Transport)</td></tr>
+<tr><td>Coordinates of the location you pick and the visible map area</td><td>Map tiles, nearby buildings, roads and rivers, elevation</td><td>VWorld, AWS open terrain data</td></tr>
+<tr><td>Number of map tiles received, screen size, browser (WebView) information, error details</td><td>Diagnosing map errors</td><td>App server logs</td></tr>
+</tbody>
+</table>
+<ul>
+<li>This information contains no names, birth information or photos, and is not linked to any user account.</li>
+<li>The Developer does not store search terms or coordinates in a database. Server operation logs (access time, IP address, requested URL) may remain for the hosting provider's retention period.</li>
+<li>All transfers are encrypted (HTTPS).</li>
+</ul>
+
+<h2>3. Current location</h2>
+<p>The App asks for location permission and reads your location once only when you tap <strong>Current location</strong>. It does not read your location when you are not using the App. The location is shown on the map and sent as described in Section 2 to fetch the surrounding map and terrain. If you decline, you can still pick a location by searching an address or tapping the map.</p>
+
+<h2>4. Compass</h2>
+<p>Orientation sensor values are used only on the device and are never sent.</p>
+
+<h2>5. Permissions</h2>
+<table>
+<thead><tr><th>Permission</th><th>Purpose</th><th>Required</th></tr></thead>
+<tbody>
+<tr><td>Internet</td><td>Maps and terrain data</td><td>Automatic (not asked)</td></tr>
+<tr><td>Location (precise and approximate)</td><td>Current location button</td><td>Optional</td></tr>
+</tbody>
+</table>
+<p>The App reads only photos you pick and does not request access to all storage.</p>
+
+<h2>6. Backup</h2>
+<ul>
+<li>The App's backup feature creates a file at a location you choose. The file is not encrypted and contains birth information and photos.</li>
+<li>If Google backup is enabled, Android may back up app data to your Google account. The Developer cannot access it.</li>
+</ul>
+
+<h2>7. Sending results</h2>
+<p>When you tap <strong>Send result</strong>, the text on screen is handed to the app you choose (KakaoTalk, email, etc.). It includes the name (nickname) and the reading, but not the birth date or address. You can edit it before sending, and nothing is sent to the Developer.</p>
+
+<h2>8. Ads and analytics</h2>
+<p>The App has no ads and no user analytics tools.</p>
+
+<h2>9. Your rights</h2>
+<p>You can view, edit and delete the information you entered on your device at any time. The Developer keeps no personal information, so there is nothing to request from the Developer. For questions, use the contact below.</p>
+
+<h2>10. Children</h2>
+<p>The App is not directed at children under 14 and does not knowingly collect their personal information.</p>
+
+<h2>11. Contact</h2>
+<ul>
+<li>Privacy officer: Mins Consulting</li>
+<li>Email: <a href="mailto:moviego1004@gmail.com">moviego1004@gmail.com</a></li>
+</ul>
+
+<h2>12. Changes</h2>
+<p>If this policy changes, the changes and the new effective date will be posted on this page.</p>
+<ul>
+<li>December 12, 2026: First effective</li>
+</ul>
+</body></html>
